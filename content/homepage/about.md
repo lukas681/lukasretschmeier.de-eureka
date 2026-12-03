@@ -46,7 +46,7 @@ widget:
     attachment: 
 ---
 
-I just finished my PhD in Algorithms under the supervision of <a href="https://rasmuspagh.net/">*Rasmus Pagh*</a> and co-supervison of <a href="https://maumueller.github.io/">Martin Aumüller</a> at <a href="https://barc.ku.dk/">BARC</a> at the University of Copenhagen.
+I just finished my PhD in Algorithms under the supervision of <a href="https://rasmuspagh.net/">*Rasmus Pagh*</a> and co-supervision of <a href="https://maumueller.github.io/">Martin Aumüller</a> at <a href="https://barc.ku.dk/">BARC</a> at the University of Copenhagen.
 I am mainly interested in Randomized Algorithms with a particular focus on <a href="https://dl.acm.org/doi/10.1007/11681878_14">Differential Privacy</a>.
 You can find my thesis here: <a href="phd-thesis.pdf">PhD Thesis</a>.
 

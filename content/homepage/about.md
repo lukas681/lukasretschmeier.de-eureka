@@ -13,7 +13,7 @@ social:
     url: docs/main.pdf
   - icon: linkedin
     iconPack: fab
-    url: https://www.linkedin.com/in/lukas-retschmeier-024a64117/
+    url: https://www.linkedin.com/in/lukas-r-024a64117/
   - icon: envelope
     iconPack: fas
     url: mailto:lure@di.ku.dk
@@ -46,8 +46,8 @@ widget:
     attachment: 
 ---
 
-I just finished my PhD in Algorithms under the supervision of <a href="https://rasmuspagh.net/">*Rasmus Pagh*</a>.
-I am mainly interested in <a href="https://dl.acm.org/doi/10.1007/11681878_14">Differential Privacy</a> with a focus on private graph algorithms.
+I just finished my PhD in Algorithms under the supervision of <a href="https://rasmuspagh.net/">*Rasmus Pagh*</a> and co-supervison of <a href="https://maumueller.github.io/">Martin Aumüller</a> at the University of Copenhagen.
+I am mainly interested in Randomized Algorithms with a particular focus on <a href="https://dl.acm.org/doi/10.1007/11681878_14">Differential Privacy</a>.
 You can find my thesis here: <a href="phd-thesis.pdf">PhD Thesis</a>.
 
 Previously, I worked as a PLM consultant at Atos, where I was responsible for full stack software development and consulting clients navigating through complex technical environments.
@@ -58,9 +58,10 @@ Outside work, I enjoy playing classical <a href="https://www.youtube.com/watch?v
 
 ### News
 
-* **[1 Oct 2026]** A paper with Anders and Rasmus got accepted to SOSA 2027!
-* **[28 Sep 2026]** I successfully defended my PhD thesis!
-* **[01 Sep 2026]** We get a paper about lower bounds for private graph problems accepted to PODS 2027!
+* **[10 Dec 2026]** A <a href="https://www.sciencedirect.com/science/article/abs/pii/S0304397526005670">paper</a> extending my master thesis got accepted to TCS!
+* **[01 Oct 2026]**  A paper with Anders and Rasmus got accepted to SOSA 2027!
+* **[28 Sep 2026]** I successfully defended my <a href="phd-thesis.pdf">PhD Thesis</a>!
+* **[01 Sep 2026]** A <a href="https://dlnext.acm.org/doi/abs/10.1145/3850138">paper</a> about lower bounds for private graph problems accepted to PODS 2027!
 <details>
 <summary>Show older news.</summary>
 * **[02 April 2026]** Some work was accepted to TPDP 26!
@@ -91,6 +92,8 @@ Outside work, I enjoy playing classical <a href="https://www.youtube.com/watch?v
   <span style="margin-left:10px" class="author">Jacob Imola, Rasmus Pagh, Lukas Retschmeier</span>
   <div style="margin-left:10px;margin-top:0px;font-style:italic">
     <span class="title">To apear in The Principles of Database Systems (PODS), 2027</span>
+    <span class="" style="margin-left:5px"><a class="url" style="font-size:10px" href="https://dlnext.acm.org/doi/abs/10.1145/3850138">(publication)</a></span>
+    <span class="" style="margin-left:5px"><a class="url" style="font-size:10px" href="https://arxiv.org/abs/2609.10877">(arxiv)</a></span>
   </div>
 </div>
 
@@ -100,6 +103,7 @@ Outside work, I enjoy playing classical <a href="https://www.youtube.com/watch?v
   <div style="margin-left:10px;margin-top:0px;font-style:italic">
     <span class="title"> Foundations of Responsible Computing (FORC), 2025</span>
     <span class="" style="margin-left:5px"><a class="url" style="font-size:10px" href="https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.FORC.2025.23">(publication)</a></span>
+    <span class="" style="margin-left:5px"><a class="url" style="font-size:10px" href="https://arxiv.org/abs/2412.10357">(arxiv)</a></span>
   </div>
 </div>
 
@@ -109,6 +113,7 @@ Outside work, I enjoy playing classical <a href="https://www.youtube.com/watch?v
   <div style="margin-left:10px;margin-top:0px;font-style:italic">
     <span class="title">The Principles of Database System (PODS), 2025</span>
     <span class="" style="margin-left:5px"><a class="url" style="font-size:10px" href="https://dl.acm.org/doi/epdf/10.1145/3725240">(publication)</a></span>
+    <span class="" style="margin-left:5px"><a class="url" style="font-size:10px" href="https://arxiv.org/abs/2412.10130v1">(arxiv)</a></span>
   </div>
 </div>
 
@@ -118,6 +123,7 @@ Outside work, I enjoy playing classical <a href="https://www.youtube.com/watch?v
   <div style="margin-left:10px;margin-top:0px;font-style:italic">
     <span class="title">International Conference in Machine Learning (ICML), 2025</span>
     <span class="" style="margin-left:5px"><a class="url" style="font-size:10px" href="https://proceedings.mlr.press/v267/andersson25a.html">(publication)</a></span>
+    <span class="" style="margin-left:5px"><a class="url" style="font-size:10px" href="https://arxiv.org/abs/2505.22449v1">(arxiv)</a></span>
   </div>
 </div>
 
@@ -146,6 +152,7 @@ Outside work, I enjoy playing classical <a href="https://www.youtube.com/watch?v
   <span style="margin-left:10px" class="author">Lukas Geis, Alexander Leonhardt, Johannes Meintrup, Ulrich Meyer, Manuel Penschuck, Lukas Retschmeier</span>
   <div style="margin-left:10px;margin-top:0px;font-style:italic">
     <span class="title"> SIAM Symposium on Algorithm Engineering and Experiments (ALENEX), 2026</span>
+    <span class="" style="margin-left:5px"><a class="url" style="font-size:10px" href="https://epubs.siam.org/doi/10.1137/1.9781611978957.9">(publication)</a></span>
   </div>
 </div>
 
@@ -154,8 +161,10 @@ Outside work, I enjoy playing classical <a href="https://www.youtube.com/watch?v
    <div class="" style="font-weight:800"><span class="year">[1] A Linear Kernel for Semitotal Dominting Set</div>
   <span style="margin-left:10px" class="author">Paloma T. Lima, Lukas Retschmeier</span>
   <div style="margin-left:10px;margin-top:0px;font-style:italic">
-    <span class="title">Under submission, Master Thesis</span>
-    <span class="" style="margin-left:5px"><a class="url" style="font-size:10px" href="docs/papers/mt.pdf">(pdf)</a></span>
+    <span class="title">Theoretical Computer Science (TCS) 2026</span>
+    <span class="" style="margin-left:5px"><a class="url" style="font-size:10px" href="https://www.sciencedirect.com/science/article/abs/pii/S0304397526005670">(publication)</a></span>
+    <span class="" style="margin-left:5px"><a class="url" style="font-size:10px" href="docs/papers/mt.pdf">(thesis)</a></span>
     <span class="" style="margin-left:5px"><a class="url" style="font-size:10px" href="docs/papers/presentation-mt.pdf">(slides)</a></span>
   </div>
+    <span style="margin-left:15px;font-style:italic" class="author">extends results from my <a href="docs/papers/mt.pdf">master's thesis</a></span>
 </div>

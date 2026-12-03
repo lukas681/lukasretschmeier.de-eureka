@@ -16,7 +16,7 @@ social:
     url: https://www.linkedin.com/in/lukas-r-024a64117/
   - icon: envelope
     iconPack: fas
-    url: mailto:lure@di.ku.dk
+    url: mailto:retschmeier.lukas@gmail.com
   - icon: github
     iconPack: fab
     url: https://github.com/lukas681

@@ -64,6 +64,7 @@ Outside work, I enjoy playing classical <a href="https://www.youtube.com/watch?v
 * **[01 Sep 2026]** A <a href="https://dlnext.acm.org/doi/abs/10.1145/3850138">paper</a> about lower bounds for private graph problems accepted to PODS 2027!
 <details>
 <summary>Show older news.</summary>
+
 * **[02 April 2026]** Some work was accepted to TPDP 26!
 * **[12 Nov  2025]** I gave a talk at Boston University during my stay abroad about our MST result from PODS. 
 * **[22 Sep 2025]** Our joint work with Lukas, Alexander, Johannes, Ulrich, and Manuel got accepted to **ALENEX 2026**! In the paper we consider the very practical problem of reducing instances of dominating set efficiently.

@@ -173,7 +173,6 @@ Outside work, I enjoy playing classical <a href="https://www.youtube.com/watch?v
 #### PhD Thesis
 <div>
    <div class="" style="font-weight:800"><span class="year">The Power of Input Perturbation for Data Privacy</div>
-   </br>
   <span style="margin-left:10px" class="author"> Lukas Retschmeier - BARC, University of Copenhagen (September 2026)
     <span class="" style="margin-left:5px"><a class="url" style="font-size:10px" href="phd-thesis.pdf">(thesis)</a></span>
 </div>
